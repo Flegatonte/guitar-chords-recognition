@@ -4,6 +4,10 @@
 
 A collaborative university project that recognizes guitar chords from fixed-camera footage of the fretboard. Instead of learning visual representations end to end, the system reconstructs the fretboard geometry, extracts a compact hand-position descriptor and uses a Random Forest classifier to identify the chord.
 
+**Documentation**
+
+- [Project presentation](docs/presentation.pdf)
+
 **Co-authors:** [Gloria Fiammengo (@Flegatonte)](https://github.com/Flegatonte) and [@xrushofblood](https://github.com/xrushofblood). The project was developed jointly on a shared workstation; the [original collaborative repository](https://github.com/xrushofblood/Guitar-Chords-Recognition) contains the original development history.
 
 **Technical overview**
