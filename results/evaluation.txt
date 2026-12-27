@@ -1,0 +1,33 @@
+Train: 862 frames, 102 videos
+Test:  226 frames, 26 videos
+
+[STEP] Performing Internal Cross-Validation...
+INTERNAL CV ACCURACY: 80.16%
+[STEP] Training on full Train set and testing on Unseen Videos...
+
+##################################################
+FINAL TEST ACCURACY: 79.65%
+##################################################
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           A       1.00      0.90      0.95        21
+          Am       0.69      1.00      0.82        20
+           C       0.71      1.00      0.83        12
+           D       0.71      1.00      0.83        17
+          Dm       0.84      0.97      0.90        33
+           E       0.65      0.95      0.77        21
+          Em       0.96      0.53      0.69        45
+           G       0.88      0.97      0.92        30
+           N       0.70      0.26      0.38        27
+
+    accuracy                           0.80       226
+   macro avg       0.79      0.84      0.79       226
+weighted avg       0.82      0.80      0.77       226
+
+
+[INFO] Confusion Matrix saved to: data/visualizations/confusion_matrix.png
+
+[STEP] Saving final production model...
+Process completed successfully!
