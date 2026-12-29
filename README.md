@@ -8,8 +8,6 @@ A collaborative university project that recognizes guitar chords from fixed-came
 
 - [Project presentation](docs/presentation.pdf)
 
-**Co-authors:** [Gloria Fiammengo (@Flegatonte)](https://github.com/Flegatonte) and [@xrushofblood](https://github.com/xrushofblood). The project was developed jointly on a shared workstation; the [original collaborative repository](https://github.com/xrushofblood/Guitar-Chords-Recognition) contains the original development history.
-
 **Technical overview**
 
 | Component | Implementation |
